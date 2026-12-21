@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix | Movies and TV Shows</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">MOVIEFLIX</div>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#trending">Movies</a>
+            <a href="#tv-shows">TV Shows</a>
+            <a href="#my-list">My List</a>
+        </nav>
+
+        <div class="nav-right">
+            <input type="search" id="movieSearch" placeholder="Search movies and shows...">
+            <button class="login-btn">Sign In</button>
+        </div>
+    </header>
+
+    <p id="noResults">No movies or TV shows found. Try another search.</p>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>The Dark Knight</h1>
+
+                <p class="movie-info">2008 | Action | Crime | ⭐ 9.0/10</p>
+
+                <p class="description">
+                    Batman faces his greatest challenge when the Joker creates
+                    chaos in Gotham City. A legendary battle between good and evil.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="watch-btn" id="watchNowBtn">
+                        ▶ Watch Trailer
+                    </button>
+
+                    <button class="info-btn more-info-btn"
+                        data-title="The Dark Knight"
+                        data-year="2008"
+                        data-image="images/dark-knight.jpg"
+                        data-description="Batman faces his greatest challenge when the Joker creates chaos in Gotham City.">
+                        More Info
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRENDING MOVIES -->
+        <section class="trending" id="trending">
+            <h2>Trending Movies</h2>
+
+            <div class="movie-container">
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/dark-knight.jpg" alt="The Dark Knight">
+
+                        <div class="movie-overlay">
+                            <h3>The Dark Knight</h3>
+                            <p>Action | 2008</p>
+
+                            <button class="more-info-btn"
+                                data-title="The Dark Knight"
+                                data-year="2008"
+                                data-image="images/dark-knight.jpg"
+                                data-description="Batman faces his greatest challenge when the Joker creates chaos in Gotham City.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="The Dark Knight">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>The Dark Knight</h3>
+                    <p class="movie-year">2008 | Action, Crime</p>
+                    <p class="movie-rating">⭐ 9.0/10</p>
+                </div>
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/inception.jpg" alt="Inception">
+
+                        <div class="movie-overlay">
+                            <h3>Inception</h3>
+                            <p>Sci-Fi | 2010</p>
+
+                            <button class="more-info-btn"
+                                data-title="Inception"
+                                data-year="2010"
+                                data-image="images/inception.jpg"
+                                data-description="A skilled thief enters people's dreams to steal secrets and attempts an almost impossible mission.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="Inception">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>Inception</h3>
+                    <p class="movie-year">2010 | Sci-Fi, Action</p>
+                    <p class="movie-rating">⭐ 8.8/10</p>
+                </div>
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/interstellar.jpg" alt="Interstellar">
+
+                        <div class="movie-overlay">
+                            <h3>Interstellar</h3>
+                            <p>Sci-Fi | 2014</p>
+
+                            <button class="more-info-btn"
+                                data-title="Interstellar"
+                                data-year="2014"
+                                data-image="images/interstellar.jpg"
+                                data-description="A group of explorers travels through a wormhole in space to search for a new home for humanity.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="Interstellar">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>Interstellar</h3>
+                    <p class="movie-year">2014 | Sci-Fi, Drama</p>
+                    <p class="movie-rating">⭐ 8.7/10</p>
+                </div>
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/oppenheimer.jpg" alt="Oppenheimer">
+
+                        <div class="movie-overlay">
+                            <h3>Oppenheimer</h3>
+                            <p>Biography | 2023</p>
+
+                            <button class="more-info-btn"
+                                data-title="Oppenheimer"
+                                data-year="2023"
+                                data-image="images/oppenheimer.jpg"
+                                data-description="The story of J. Robert Oppenheimer and his role in the development of the atomic bomb.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="Oppenheimer">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>Oppenheimer</h3>
+                    <p class="movie-year">2023 | Biography, Drama</p>
+                    <p class="movie-rating">⭐ 8.3/10</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- POPULAR MOVIES -->
+        <section class="popular">
+            <h2>Popular Movies</h2>
+
+            <div class="movie-container">
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/dark-knight.jpg" alt="The Dark Knight">
+
+                        <div class="movie-overlay">
+                            <h3>The Dark Knight</h3>
+                            <p>Action | 2008</p>
+
+                            <button class="more-info-btn"
+                                data-title="The Dark Knight"
+                                data-year="2008"
+                                data-image="images/dark-knight.jpg"
+                                data-description="Batman faces his greatest challenge when the Joker creates chaos in Gotham City.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="The Dark Knight">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>The Dark Knight</h3>
+                    <p class="movie-year">2008 | Action, Crime</p>
+                    <p class="movie-rating">⭐ 9.0/10</p>
+                </div>
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/inception.jpg" alt="Inception">
+
+                        <div class="movie-overlay">
+                            <h3>Inception</h3>
+                            <p>Sci-Fi | 2010</p>
+
+                            <button class="more-info-btn"
+                                data-title="Inception"
+                                data-year="2010"
+                                data-image="images/inception.jpg"
+                                data-description="A skilled thief enters people's dreams to steal secrets and attempts an almost impossible mission.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="Inception">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>Inception</h3>
+                    <p class="movie-year">2010 | Sci-Fi, Action</p>
+                    <p class="movie-rating">⭐ 8.8/10</p>
+                </div>
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/interstellar.jpg" alt="Interstellar">
+
+                        <div class="movie-overlay">
+                            <h3>Interstellar</h3>
+                            <p>Sci-Fi | 2014</p>
+
+                            <button class="more-info-btn"
+                                data-title="Interstellar"
+                                data-year="2014"
+                                data-image="images/interstellar.jpg"
+                                data-description="A group of explorers travels through a wormhole in space to search for a new home for humanity.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="Interstellar">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>Interstellar</h3>
+                    <p class="movie-year">2014 | Sci-Fi, Drama</p>
+                    <p class="movie-rating">⭐ 8.7/10</p>
+                </div>
+
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="images/oppenheimer.jpg" alt="Oppenheimer">
+
+                        <div class="movie-overlay">
+                            <h3>Oppenheimer</h3>
+                            <p>Biography | 2023</p>
+
+                            <button class="more-info-btn"
+                                data-title="Oppenheimer"
+                                data-year="2023"
+                                data-image="images/oppenheimer.jpg"
+                                data-description="The story of J. Robert Oppenheimer and his role in the development of the atomic bomb.">
+                                More Info
+                            </button>
+
+                            <button class="add-list-btn" data-title="Oppenheimer">
+                                + My List
+                            </button>
+                        </div>
+                    </div>
+
+                    <h3>Oppenheimer</h3>
+                    <p class="movie-year">2023 | Biography, Drama</p>
+                    <p class="movie-rating">⭐ 8.3/10</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TV SHOWS -->
+        <section class="tv-shows" id="tv-shows">
+            <h2>TV Shows</h2>
+
+            <div class="tv-container">
+
+                <div class="tv-card">
+                    <img src="images/tv-breaking-bad.jpg" alt="Breaking Bad">
+
+                    <div class="tv-details">
+                        <h3>Breaking Bad</h3>
+                        <p class="tv-year">2008–2013 | Crime, Drama</p>
+                        <p class="tv-rating">⭐ 9.5/10</p>
+
+                        <button class="tv-more-info"
+                            data-title="Breaking Bad"
+                            data-year="2008–2013"
+                            data-image="images/tv-breaking-bad.jpg"
+                            data-description="A chemistry teacher diagnosed with cancer turns to manufacturing drugs with a former student.">
+                            More Info
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tv-card">
+                    <img src="images/stranger-things.jpg" alt="Stranger Things">
+
+                    <div class="tv-details">
+                        <h3>Stranger Things</h3>
+                        <p class="tv-year">2016–2025 | Sci-Fi, Thriller</p>
+                        <p class="tv-rating">⭐ 8.6/10</p>
+
+                        <button class="tv-more-info"
+                            data-title="Stranger Things"
+                            data-year="2016–2025"
+                            data-image="images/stranger-things.jpg"
+                            data-description="A group of friends discovers supernatural mysteries and secret experiments in their town.">
+                            More Info
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tv-card">
+                    <img src="images/money-heist.jpg" alt="Money Heist">
+
+                    <div class="tv-details">
+                        <h3>Money Heist</h3>
+                        <p class="tv-year">2017–2021 | Crime, Thriller</p>
+                        <p class="tv-rating">⭐ 8.2/10</p>
+
+                        <button class="tv-more-info"
+                            data-title="Money Heist"
+                            data-year="2017–2021"
+                            data-image="images/money-heist.jpg"
+                            data-description="A criminal mastermind recruits a team to carry out ambitious heists.">
+                            More Info
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tv-card">
+                    <img src="images/wednesday.jpg" alt="Wednesday">
+
+                    <div class="tv-details">
+                        <h3>Wednesday</h3>
+                        <p class="tv-year">2022–Present | Comedy, Mystery</p>
+                        <p class="tv-rating">⭐ 8.0/10</p>
+
+                        <button class="tv-more-info"
+                            data-title="Wednesday"
+                            data-year="2022–Present"
+                            data-image="images/wednesday.jpg"
+                            data-description="Wednesday Addams investigates mysterious events at Nevermore Academy.">
+                            More Info
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MY LIST -->
+        <section class="my-list" id="my-list">
+            <h2>My List</h2>
+            <div class="movie-container" id="myListContainer"></div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">MOVIEFLIX</h2>
+
+            <p>Your favourite destination for discovering movies and TV shows.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#trending">Movies</a>
+                <a href="#tv-shows">TV Shows</a>
+                <a href="#my-list">My List</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 MovieFlix. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- REUSABLE MORE INFO MODAL -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+
+            <img id="modalImage" src="" alt="Movie Poster">
+
+            <h2 id="modalTitle"></h2>
+            <p id="modalYear"></p>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+</body>
+</html>
