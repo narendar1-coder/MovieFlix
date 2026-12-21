@@ -70,3 +70,22 @@ The objective of MovieFlix is to build an interactive and responsive frontend ap
 ---
 
 ⭐ If you like this project, consider giving the repository a star!
+## 📸 Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Movies Section
+![Movies](screenshots/trendingmovies.png)
+
+### Movies Section
+![Movies](screenshots/popularmovies.png)
+
+### TV Shows
+![TV Shows](screenshots/tv-shows.png)
+
+### Movie Details
+![Movie Details](screenshots/movie-details.png)
+
+### My List
+![My List](screenshots/my-list.png)
